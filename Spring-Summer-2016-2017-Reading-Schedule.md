@@ -21,17 +21,31 @@
 
 |Order |     Moderator        | Paper           | Date  | Location |
 |-------------:|:-------------|:-------------| -----:| ---:|
-|  1 | Edilson | []()      | TBD | 1-114 |
-|  1 | Edilson | []()      | TBD | 1-114 |
-|  1 | Edilson | []()      | TBD | 1-114 |
-|  1 | Edilson | []()      | TBD | 1-114 |
-|  1 | Edilson | []()      | TBD | 1-114 |
-|  1 | Edilson | []()      | TBD | 1-114 |
-|  1 | Edilson | []()      | TBD | 1-114 |
-|  1 | Edilson | []()      | TBD | 1-114 |
-|  1 | Edilson | []()      | TBD | 1-114 |
-|  1 | Edilson | []()      | TBD | 1-114 |
-|  1 | Edilson | []()      | TBD | 1-114 |
+|  1 | Edilson | [Reading the markets: Forecasting public opinion of political candidates by news analysis](https://static.googleusercontent.com/media/research.google.com/pt-BR//pubs/archive/34666.pdf)      | TBD | 1-114 |
+|  1 | Edilson | [An empirical investigation of statistical significance in NLP](http://www.aclweb.org/anthology/D/D12/D12-1091.pdf)      | TBD | 1-114 |
+|  1 | Edilson | [Modeling missing data in distant supervision for information extraction](https://transacl.org/ojs/index.php/tacl/article/viewFile/163/24)      | TBD | 1-114 |
+|  1 | Edilson | [Combining Generative and Discriminative Model Scores for Distant Supervision](http://www.aclweb.org/website/old_anthology/D/D13/D13-1003.pdf)      | TBD | 1-114 |
+|  1 | Edilson | [A discriminative graph-based parser for the abstract meaning representation](http://repository.cmu.edu/cgi/viewcontent.cgi?article=1163&context=lti)      | TBD | 1-114 |
+|  1 | Edilson | [Probabilistic Soft Logic for Semantic Textual Similarity](http://www.cs.utexas.edu/~ml/papers/beltagy.acl14.pdf)      | TBD | 1-114 |
+|  1 | Edilson | [Distributed Representations of Sentences and Documents](http://www.jmlr.org/proceedings/papers/v32/le14.pdf)      | TBD | 1-114 |
+|  1 | Edilson | [A convolutional neural network for modelling sentences](https://arxiv.org/pdf/1404.2188.pdf)      | TBD | 1-114 |
+|  1 | Edilson | [A Fast and Accurate Dependency Parser using Neural Networks](http://cs.stanford.edu/people/danqi/papers/emnlp2014.pdf)      | TBD | 1-114 |
+|  1 | Edilson | [A dependency parser for tweets](http://repository.cmu.edu/cgi/viewcontent.cgi?article=1159&context=lti)      | TBD | 1-114 |
+|  1 | Edilson | [On Using Very Large Target Vocabulary for Neural Machine Translation](http://www.aclweb.org/anthology/P15-1001.pdf)      | TBD | 1-114 |
+|  1 | Edilson | [What's Cookin'? Interpreting Cooking Videos using Text, Speech and Vision](https://arxiv.org/pdf/1503.01558.pdf)      | TBD | 1-114 |
+|  1 | Edilson | [How to Memorize a Random 60-Bit String](http://www.aclweb.org/anthology/N15-1180)      | TBD | 1-114 |
+|  1 | Edilson | [Joint RNN-based greedy parsing and word composition](https://arxiv.org/pdf/1412.7028.pdf)      | TBD | 1-114 |
+|  1 | Edilson | [Skip-thought vectors](http://papers.nips.cc/paper/5950-skip-thought-vectors.pdf)      | TBD | 1-114 |
+|  1 | Edilson | [Language understanding for text-based games using deep reinforcement learning](https://arxiv.org/pdf/1506.08941.pdf)      | TBD | 1-114 |
+|  1 | Edilson | [End-to-End memory networks](http://papers.nips.cc/paper/5846-end-to-end-memory-networks.pdf)      | TBD | 1-114 |
+|  1 | Edilson | [Learning to compose neural networks for question answering](https://arxiv.org/pdf/1601.01705.pdf)      | TBD | 1-114 |
+|  1 | Edilson | [Long-term recurrent convolutional networks for visual recognition and description](http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Donahue_Long-Term_Recurrent_Convolutional_2015_CVPR_paper.pdf)      | TBD | 1-114 |
+|  1 | Edilson | [Learning to search better than your teacher](http://www.jmlr.org/proceedings/papers/v37/changb15.pdf)      | TBD | 1-114 |
+|  1 | Edilson | [Attention Correctness in Neural Image Captioning](https://arxiv.org/pdf/1605.09553.pdf)      | TBD | 1-114 |
+|  1 | Edilson | [Sequence level training with recurrent neural networks](https://arxiv.org/pdf/1511.06732.pdf)      | TBD | 1-114 |
+|  1 | Edilson | [Exploring the limits of language modeling](https://arxiv.org/pdf/1602.02410.pdf)      | TBD | 1-114 |
+|  1 | Edilson | [Linear algebraic structure of word senses, with applications to polysemy](https://arxiv.org/pdf/1601.03764.pdf)      | TBD | 1-114 |
+|  1 | Edilson | [End-to-End Reinforcement Learning of Dialogue Agents for Information Access](https://arxiv.org/pdf/1609.00777.pdf)      | TBD | 1-114 |
 
 
 # Supplementary Materials
