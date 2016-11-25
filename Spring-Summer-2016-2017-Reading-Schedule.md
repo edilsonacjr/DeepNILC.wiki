@@ -55,3 +55,4 @@ _Below is a list of any important related resources that someone has asked to be
 |Order |     Requester        | Additional Resource  | Date  |
 |-------------:|:-------------|:-------------| -----:|
 | 1 | Edilson | [Deep Learning Blog - Colah](http://colah.github.io/) | - |
+| 2 | Leandro | [Dropout](http://www.jmlr.org/papers/volume15/srivastava14a.old/source/srivastava14a.pdf) | - |
