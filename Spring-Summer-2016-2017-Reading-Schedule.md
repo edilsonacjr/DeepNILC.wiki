@@ -10,11 +10,12 @@
 |  7 | Edilson | [Don't count, predict! A systematic comparison of context-counting vs. context-predicting semantic vectors.](http://anthology.aclweb.org/P/P14/P14-1023.pdf)      | 07/12/2016 | 1-114 |
 |  8 | Edilson | [LSTM: A Search Space Odyssey](https://arxiv.org/pdf/1503.04069v1.pdf)      | 14/12/2016 | 1-114 |
 |  9 | Edilson | [Sequence to sequence learning with neural networks](http://papers.nips.cc/paper/5346-information-based-learning-by-agents-in-unbounded-state-spaces.pdf)      | 14/12/2016 | 1-114 |
-|  10 | Edilson | [Neural machine translation by jointly learning to align and translate](https://arxiv.org/pdf/1409.0473.pdf)      | 21/12/2016 | 1-114 |
-|  11 | Edilson | [Effective approaches to attention-based neural machine translation](https://arxiv.org/pdf/1508.04025.pdf)      | 21/12/2016 | 1-114 |
-|  12 | Edilson | [Teaching machines to read and comprehend](http://papers.nips.cc/paper/5945-teaching-machines-to-read-and-comprehend.pdf)      | TBD | 1-114 |
-|  13 | Edilson | [A neural attention model for abstractive sentence summarization](https://arxiv.org/pdf/1509.00685.pdf)      | TBD | 1-114 |
-|  14 | Edilson | [Reasoning about entailment with neural attention](https://arxiv.org/pdf/1509.06664.pdf)      | TBD | 1-114 |
+|  10 | Edilson | [Neural machine translation by jointly learning to align and translate](https://arxiv.org/pdf/1409.0473.pdf)      | 11/01/2016 | 1-114 |
+|  11 | Edilson | [Effective approaches to attention-based neural machine translation](https://arxiv.org/pdf/1508.04025.pdf)      | 11/01/2016 | 1-114 |
+|  12 | Edilson | [On Using Very Large Target Vocabulary for Neural Machine Translation](http://www.aclweb.org/anthology/P15-1001)      | 11/01/2016 | 1-114 |
+|  13 | Edilson | [Teaching machines to read and comprehend](http://papers.nips.cc/paper/5945-teaching-machines-to-read-and-comprehend.pdf)      | TBD | 1-114 |
+|  14 | Edilson | [A neural attention model for abstractive sentence summarization](https://arxiv.org/pdf/1509.00685.pdf)      | TBD | 1-114 |
+|  15 | Edilson | [Reasoning about entailment with neural attention](https://arxiv.org/pdf/1509.06664.pdf)      | TBD | 1-114 |
 
 
 # Reading Schedule for Spring/Summer 2016/2017
