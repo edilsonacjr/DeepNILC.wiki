@@ -32,21 +32,20 @@
 |  8 | Edilson | [A convolutional neural network for modelling sentences](https://arxiv.org/pdf/1404.2188.pdf)      | TBD | 1-114 |
 |  9 | Edilson | [A Fast and Accurate Dependency Parser using Neural Networks](http://cs.stanford.edu/people/danqi/papers/emnlp2014.pdf)      | TBD | 1-114 |
 |  10 | Edilson | [A dependency parser for tweets](http://repository.cmu.edu/cgi/viewcontent.cgi?article=1159&context=lti)      | TBD | 1-114 |
-|  11 | Edilson | [On Using Very Large Target Vocabulary for Neural Machine Translation](http://www.aclweb.org/anthology/P15-1001.pdf)      | TBD | 1-114 |
-|  12 | Edilson | [What's Cookin'? Interpreting Cooking Videos using Text, Speech and Vision](https://arxiv.org/pdf/1503.01558.pdf)      | TBD | 1-114 |
-|  13 | Edilson | [How to Memorize a Random 60-Bit String](http://www.aclweb.org/anthology/N15-1180)      | TBD | 1-114 |
-|  14 | Edilson | [Joint RNN-based greedy parsing and word composition](https://arxiv.org/pdf/1412.7028.pdf)      | TBD | 1-114 |
-|  15 | Edilson | [Skip-thought vectors](http://papers.nips.cc/paper/5950-skip-thought-vectors.pdf)      | TBD | 1-114 |
-|  16 | Edilson | [Language understanding for text-based games using deep reinforcement learning](https://arxiv.org/pdf/1506.08941.pdf)      | TBD | 1-114 |
-|  17 | Edilson | [End-to-End memory networks](http://papers.nips.cc/paper/5846-end-to-end-memory-networks.pdf)      | TBD | 1-114 |
-|  18 | Edilson | [Learning to compose neural networks for question answering](https://arxiv.org/pdf/1601.01705.pdf)      | TBD | 1-114 |
-|  19 | Edilson | [Long-term recurrent convolutional networks for visual recognition and description](http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Donahue_Long-Term_Recurrent_Convolutional_2015_CVPR_paper.pdf)      | TBD | 1-114 |
-|  20 | Edilson | [Learning to search better than your teacher](http://www.jmlr.org/proceedings/papers/v37/changb15.pdf)      | TBD | 1-114 |
-|  21 | Edilson | [Attention Correctness in Neural Image Captioning](https://arxiv.org/pdf/1605.09553.pdf)      | TBD | 1-114 |
-|  22 | Edilson | [Sequence level training with recurrent neural networks](https://arxiv.org/pdf/1511.06732.pdf)      | TBD | 1-114 |
-|  23 | Edilson | [Exploring the limits of language modeling](https://arxiv.org/pdf/1602.02410.pdf)      | TBD | 1-114 |
-|  24 | Edilson | [Linear algebraic structure of word senses, with applications to polysemy](https://arxiv.org/pdf/1601.03764.pdf)      | TBD | 1-114 |
-|  25 | Edilson | [End-to-End Reinforcement Learning of Dialogue Agents for Information Access](https://arxiv.org/pdf/1609.00777.pdf)      | TBD | 1-114 |
+|  11 | Edilson | [What's Cookin'? Interpreting Cooking Videos using Text, Speech and Vision](https://arxiv.org/pdf/1503.01558.pdf)      | TBD | 1-114 |
+|  12 | Edilson | [How to Memorize a Random 60-Bit String](http://www.aclweb.org/anthology/N15-1180)      | TBD | 1-114 |
+|  13 | Edilson | [Joint RNN-based greedy parsing and word composition](https://arxiv.org/pdf/1412.7028.pdf)      | TBD | 1-114 |
+|  14 | Edilson | [Skip-thought vectors](http://papers.nips.cc/paper/5950-skip-thought-vectors.pdf)      | TBD | 1-114 |
+|  15 | Edilson | [Language understanding for text-based games using deep reinforcement learning](https://arxiv.org/pdf/1506.08941.pdf)      | TBD | 1-114 |
+|  16 | Edilson | [End-to-End memory networks](http://papers.nips.cc/paper/5846-end-to-end-memory-networks.pdf)      | TBD | 1-114 |
+|  17 | Edilson | [Learning to compose neural networks for question answering](https://arxiv.org/pdf/1601.01705.pdf)      | TBD | 1-114 |
+|  18 | Edilson | [Long-term recurrent convolutional networks for visual recognition and description](http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Donahue_Long-Term_Recurrent_Convolutional_2015_CVPR_paper.pdf)      | TBD | 1-114 |
+|  19 | Edilson | [Learning to search better than your teacher](http://www.jmlr.org/proceedings/papers/v37/changb15.pdf)      | TBD | 1-114 |
+|  20 | Edilson | [Attention Correctness in Neural Image Captioning](https://arxiv.org/pdf/1605.09553.pdf)      | TBD | 1-114 |
+|  21 | Edilson | [Sequence level training with recurrent neural networks](https://arxiv.org/pdf/1511.06732.pdf)      | TBD | 1-114 |
+|  22 | Edilson | [Exploring the limits of language modeling](https://arxiv.org/pdf/1602.02410.pdf)      | TBD | 1-114 |
+|  23 | Edilson | [Linear algebraic structure of word senses, with applications to polysemy](https://arxiv.org/pdf/1601.03764.pdf)      | TBD | 1-114 |
+|  24 | Edilson | [End-to-End Reinforcement Learning of Dialogue Agents for Information Access](https://arxiv.org/pdf/1609.00777.pdf)      | TBD | 1-114 |
 
 
 # Supplementary Materials
