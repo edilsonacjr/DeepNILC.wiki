@@ -27,16 +27,16 @@
 |  3 | Edilson | [Modeling missing data in distant supervision for information extraction](https://transacl.org/ojs/index.php/tacl/article/viewFile/163/24)      | 01/02/2017 | 1-114 |
 |  4 | Edilson | [Combining Generative and Discriminative Model Scores for Distant Supervision](http://www.aclweb.org/website/old_anthology/D/D13/D13-1003.pdf)      | 15/03/2017 | 1-114 |
 |  5 | Edilson | [A discriminative graph-based parser for the abstract meaning representation](http://repository.cmu.edu/cgi/viewcontent.cgi?article=1163&context=lti)      | 15/03/2017 | 1-114 |
-|  6 | Edilson | [Probabilistic Soft Logic for Semantic Textual Similarity](http://www.cs.utexas.edu/~ml/papers/beltagy.acl14.pdf)      | TBD | 1-114 |
-|  7 | Edilson | [Distributed Representations of Sentences and Documents](http://www.jmlr.org/proceedings/papers/v32/le14.pdf)      | TBD | 1-114 |
-|  8 | Edilson | [A convolutional neural network for modelling sentences](https://arxiv.org/pdf/1404.2188.pdf)      | TBD | 1-114 |
-|  9 | Edilson | [A Fast and Accurate Dependency Parser using Neural Networks](http://cs.stanford.edu/people/danqi/papers/emnlp2014.pdf)      | TBD | 1-114 |
-|  10 | Edilson | [A dependency parser for tweets](http://repository.cmu.edu/cgi/viewcontent.cgi?article=1159&context=lti)      | TBD | 1-114 |
-|  11 | Edilson | [What's Cookin'? Interpreting Cooking Videos using Text, Speech and Vision](https://arxiv.org/pdf/1503.01558.pdf)      | TBD | 1-114 |
-|  12 | Edilson | [How to Memorize a Random 60-Bit String](http://www.aclweb.org/anthology/N15-1180)      | TBD | 1-114 |
-|  13 | Edilson | [Joint RNN-based greedy parsing and word composition](https://arxiv.org/pdf/1412.7028.pdf)      | TBD | 1-114 |
-|  14 | Edilson | [Skip-thought vectors](http://papers.nips.cc/paper/5950-skip-thought-vectors.pdf)      | TBD | 1-114 |
-|  15 | Edilson | [Language understanding for text-based games using deep reinforcement learning](https://arxiv.org/pdf/1506.08941.pdf)      | TBD | 1-114 |
+|  6 | Edilson | [Probabilistic Soft Logic for Semantic Textual Similarity](http://www.cs.utexas.edu/~ml/papers/beltagy.acl14.pdf)      | 23/03/2017 | 1-114 |
+|  7 | Edilson | [Distributed Representations of Sentences and Documents](http://www.jmlr.org/proceedings/papers/v32/le14.pdf)      | 23/03/2017 | 1-114 |
+|  8 | Edilson | [A convolutional neural network for modelling sentences](https://arxiv.org/pdf/1404.2188.pdf)      | 29/03/2017 | 1-114 |
+|  9 | Edilson | [A Fast and Accurate Dependency Parser using Neural Networks](http://cs.stanford.edu/people/danqi/papers/emnlp2014.pdf)      | 29/03/2017 | 1-114 |
+|  10 | Edilson | [A dependency parser for tweets](http://repository.cmu.edu/cgi/viewcontent.cgi?article=1159&context=lti)      | 05/04/2017 | 1-114 |
+|  11 | Edilson | [What's Cookin'? Interpreting Cooking Videos using Text, Speech and Vision](https://arxiv.org/pdf/1503.01558.pdf)      | 05/04/2017 | 1-114 |
+|  12 | Edilson | [How to Memorize a Random 60-Bit String](http://www.aclweb.org/anthology/N15-1180)      | 12/04/2017 | 1-114 |
+|  13 | Edilson | [Joint RNN-based greedy parsing and word composition](https://arxiv.org/pdf/1412.7028.pdf)      | 12/04/2017 | 1-114 |
+|  14 | Edilson | [Skip-thought vectors](http://papers.nips.cc/paper/5950-skip-thought-vectors.pdf)      | 19/04/2017 | 1-114 |
+|  15 | Edilson | [Language understanding for text-based games using deep reinforcement learning](https://arxiv.org/pdf/1506.08941.pdf)      | 19/04/2017 | 1-114 |
 |  16 | Edilson | [End-to-End memory networks](http://papers.nips.cc/paper/5846-end-to-end-memory-networks.pdf)      | TBD | 1-114 |
 |  17 | Edilson | [Learning to compose neural networks for question answering](https://arxiv.org/pdf/1601.01705.pdf)      | TBD | 1-114 |
 |  18 | Edilson | [Long-term recurrent convolutional networks for visual recognition and description](http://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Donahue_Long-Term_Recurrent_Convolutional_2015_CVPR_paper.pdf)      | TBD | 1-114 |
